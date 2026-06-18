@@ -1,16 +1,26 @@
-## Hi there 👋
+## Hi there, I'm Ayushi Prajapat 👋
 
-<!--
-**ayushiinsights26/ayushiinsights26** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+📊 Aspiring Data Analyst | MBA (Business Analytics) | BBA (Finance)
 
-Here are some ideas to get you started:
+I'm passionate about transforming raw data into meaningful insights that drive better business decisions. My journey from Business Development to Data Analytics has strengthened my analytical thinking, problem-solving, and business understanding.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+💻 Currently Working With
+  📊 Power BI |
+  🗄️ SQL |
+  📈 Microsoft Excel |
+  🐍 Python (Pandas) |
+
+
+🌱 Currently Learning
+    Advanced SQL |
+    Python for Data Analysis |
+    Data Visualization |
+    Business Intelligence |
+
+
+📫 How to reach me:
+    LinkedIn: www.linkedin.com/in/ayushi-prajapat-940980155
+    Email: prajapat.ayushi0110@gmail.com
+
+
 -->
